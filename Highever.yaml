@@ -94,3 +94,5 @@ payload:
   - DOMAIN-SUFFIX,lovart.ai
   # >moen.com
   - DOMAIN-SUFFIX,moen.com
+  # >horow.com
+  - DOMAIN-SUFFIX,horow.com
