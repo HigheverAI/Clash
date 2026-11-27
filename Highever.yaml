@@ -97,3 +97,5 @@ payload:
   # >horow.com
   - DOMAIN-SUFFIX,horow.com
   - DOMAIN-SUFFIX,store.xecurify.com
+  # >disp.oxylabs.io
+  - DOMAIN-SUFFIX,disp.oxylabs.io
