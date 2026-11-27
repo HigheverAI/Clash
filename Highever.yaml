@@ -96,3 +96,4 @@ payload:
   - DOMAIN-SUFFIX,moen.com
   # >horow.com
   - DOMAIN-SUFFIX,horow.com
+  - DOMAIN-SUFFIX,store.xecurify.com
