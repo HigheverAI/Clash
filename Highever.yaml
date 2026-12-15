@@ -101,3 +101,5 @@ payload:
   - DOMAIN-SUFFIX,disp.oxylabs.io
   # >ferguson.com
   - DOMAIN-SUFFIX,ferguson.com
+  # >app.hellosign.com
+  - DOMAIN-SUFFIX,app.hellosign.com
