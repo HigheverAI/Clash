@@ -103,3 +103,5 @@ payload:
   - DOMAIN-SUFFIX,ferguson.com
   # >app.hellosign.com
   - DOMAIN-SUFFIX,app.hellosign.com
+  # >castorama-verification.hyperwallet.com
+  - DOMAIN-SUFFIX,castorama-verification.hyperwallet.com
